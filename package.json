@@ -1,0 +1,3 @@
+{"name":"prowider-leads","private":true,
+"scripts":{"dev":"next dev","build":"next build","start":"next start","db:setup":"node --env-file=.env scripts/setup.mjs"},
+"dependencies":{"next":"^15.5.0","react":"^19.0.0","react-dom":"^19.0.0","pg":"^8.13.0"}}
